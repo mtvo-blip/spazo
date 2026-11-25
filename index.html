@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Spazo – Werkplekken dichtbij, wanneer jij wilt</title>
+  <meta name="description" content="Spazo: huur en verhuur kantoorruimte en flexplekken. Voor teams dichtbij huis, digital nomads en kleine bedrijven.">
+  <style>
+    :root {
+      --bg: #fbfaf7;
+      --surface: #ffffff;
+      --text: #1d1f24;
+      --muted: #5b616e;
+      --accent: #e0573b;
+      --accent-dark: #b9412a;
+      --line: #e7e3dc;
+      --radius: 14px;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #14161a;
+        --surface: #1d2026;
+        --text: #f1efe9;
+        --muted: #a6abb5;
+        --accent: #f0714f;
+        --accent-dark: #ff8a6a;
+        --line: #2c3038;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+    header { padding: 20px 0; }
+    header .wrap { display: flex; align-items: center; justify-content: space-between; }
+    .logo { font-weight: 800; font-size: 1.5rem; letter-spacing: -0.02em; color: var(--text); text-decoration: none; }
+    .logo span { color: var(--accent); }
+    nav a { color: var(--muted); text-decoration: none; margin-left: 20px; font-size: 0.95rem; }
+    nav a:hover { color: var(--text); }
+    .hero { padding: 64px 0 56px; }
+    .hero h1 { font-size: clamp(2rem, 5vw, 3.4rem); line-height: 1.1; letter-spacing: -0.03em; margin: 0 0 18px; max-width: 760px; }
+    .hero p { font-size: 1.15rem; color: var(--muted); max-width: 600px; margin: 0 0 30px; }
+    .buttons { display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn { display: inline-block; padding: 13px 22px; border-radius: 999px; font-weight: 600; text-decoration: none; }
+    .btn-primary { background: var(--accent); color: #fff; }
+    .btn-primary:hover { background: var(--accent-dark); }
+    .btn-ghost { border: 1.5px solid var(--line); color: var(--text); }
+    .btn-ghost:hover { border-color: var(--text); }
+    section { padding: 48px 0; }
+    h2 { font-size: 1.8rem; letter-spacing: -0.02em; margin: 0 0 24px; }
+    .grid { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+    .card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; }
+    .card h3 { margin: 0 0 8px; font-size: 1.15rem; }
+    .card p { margin: 0; color: var(--muted); }
+    .icon { font-size: 1.6rem; margin-bottom: 10px; }
+    .steps { counter-reset: step; }
+    .steps .card h3::before { counter-increment: step; content: counter(step) ". "; color: var(--accent); }
+    .cta { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 40px 28px; text-align: center; }
+    .cta p { color: var(--muted); margin: 0 auto 22px; max-width: 520px; }
+    footer { padding: 32px 0 48px; color: var(--muted); font-size: 0.9rem; }
+    @media (max-width: 560px) {
+      nav { display: none; }
+      .hero { padding: 40px 0; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <a class="logo" href="/">spazo<span>.</span></a>
+      <nav>
+        <a href="#voor-wie">Voor wie</a>
+        <a href="#hoe-het-werkt">Hoe het werkt</a>
+        <a href="#aanbieden">Ruimte aanbieden</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap hero">
+      <h1>Een fijne werkplek, gewoon om de hoek.</h1>
+      <p>Spazo verbindt mensen die ruimte over hebben met mensen die een plek zoeken om te werken. Boek een flexplek of een complete kantoorruimte, per dag of per week.</p>
+      <div class="buttons">
+        <a class="btn btn-primary" href="#hoe-het-werkt">Vind een werkplek</a>
+        <a class="btn btn-ghost" href="#aanbieden">Bied je ruimte aan</a>
+      </div>
+    </div>
+
+    <section id="voor-wie">
+      <div class="wrap">
+        <h2>Voor wie is Spazo?</h2>
+        <div class="grid">
+          <div class="card">
+            <div class="icon" aria-hidden="true">🤝</div>
+            <h3>Teams dichtbij huis</h3>
+            <p>Samen werken zonder lange reistijd naar het hoofdkantoor. Kies een plek die voor iedereen handig ligt.</p>
+          </div>
+          <div class="card">
+            <div class="icon" aria-hidden="true">🌍</div>
+            <h3>Digital nomads</h3>
+            <p>Snelle wifi, goede koffie en een rustig bureau, waar je ook bent. Zonder abonnement.</p>
+          </div>
+          <div class="card">
+            <div class="icon" aria-hidden="true">🏢</div>
+            <h3>Kleine bedrijven</h3>
+            <p>Flexibel ruimte huren wanneer je groeit, zonder vast te zitten aan een langlopend huurcontract.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="hoe-het-werkt">
+      <div class="wrap">
+        <h2>Zo werkt het</h2>
+        <div class="grid steps">
+          <div class="card">
+            <h3>Zoek</h3>
+            <p>Bekijk werkplekken bij jou in de buurt, met foto's, voorzieningen en prijzen.</p>
+          </div>
+          <div class="card">
+            <h3>Boek</h3>
+            <p>Kies je datum en boek direct online. Je weet meteen waar je aan toe bent.</p>
+          </div>
+          <div class="card">
+            <h3>Werk</h3>
+            <p>Kom langs, ga zitten en aan de slag. Na afloop laat je een review achter.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="aanbieden">
+      <div class="wrap">
+        <div class="cta">
+          <h2>Heb je ruimte over?</h2>
+          <p>Een leeg bureau, een vergaderzaal of een hele verdieping: verdien eraan door het via Spazo te verhuren. Jij bepaalt wanneer en voor welke prijs.</p>
+          <a class="btn btn-primary" href="mailto:info@spazo.nl?subject=Ruimte%20aanbieden%20via%20Spazo">Neem contact op</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">© 2026 Spazo · Werkplekken dichtbij, wanneer jij wilt.</div>
+  </footer>
+</body>
+</html>

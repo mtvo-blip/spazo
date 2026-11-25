@@ -1,0 +1,30 @@
+# Besturingssysteem-bestanden
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Lokale instellingen van Claude Code
+.claude/settings.local.json
+
+# Geheimen: nooit uploaden
+.env
+.env.*
+*.pem
+*.key
+
+# Afhankelijkheden en build-uitvoer (voor later)
+node_modules/
+dist/
+build/
+.cache/
+
+# Logbestanden
+*.log
